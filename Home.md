@@ -3,7 +3,7 @@
 ## User:
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Contains basic user information (id, email, password, etc.) | Entrants |
+| Contains basic user information (id, email, password, privilege(s) etc.) | Entrants |
 | Join / opt out of waiting lists or events having been drawn for | Organizer |
 | Receives notification (selected or not) | Administrator |
 | Identified by device | 
