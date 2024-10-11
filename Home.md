@@ -31,12 +31,15 @@
 | Can create new lists | 
 | Can return entire lists |
 
+# **QRCode:**
 
 ## QRCode:
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Contains a QR Code for a given Event | Event |
 | QR Code contains information about an event | User |
+
+# **PosterImage:**
 
 ## PosterImage:
 | Responsibilities | Collaborators |
