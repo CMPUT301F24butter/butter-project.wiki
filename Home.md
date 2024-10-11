@@ -7,7 +7,7 @@
 | ---------------- | ------------- |
 | Contains user information | UserDB |
 | Attributes include device ID, name, privilege(s), optional facility, etc. | UserListDB |
-| Attributes can be updates, but all updates will have a corresponding call to the UserDB in order to keep data consistent |
+| Attributes can be updated, but all updates will have a corresponding call to the UserDB in order to keep data consistent |
 
 ## UserDB:
 | Responsibilities | Collaborators |
@@ -24,7 +24,7 @@
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Manages a Firebase collection of lists of users | User |
-| These lists may be event waitlists, event draw lists, event registration lists, event cancellation lists | UserDB |
+| These lists may be event waitlists, event draw lists, event registration lists, event cancellation lists, etc. | UserDB |
 | Each list (document) is uniquely identified by an ID | Event |
 | The fields of the collection are the unique device IDs of users in that list, as to represent the User being in that list |
 | Can add to a list |
@@ -49,7 +49,7 @@
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Manages a Firebase collection of events| Event |
-| Each document is uniquely identified by Event ID, and the fields within the collection are the attributes of the Event class |
+| Each document is uniquely identified by an ID, and the fields within the collection are the attributes of the Event class |
 | Can add documents |
 | Can remove documents |
 | Can edit/update the fields of a document |
@@ -87,7 +87,6 @@
 | ---------------- | ------------- |
 | Manages a Firebase collection of all PosterImages | PosterImage |
 | PosterImages are uniquely identified by an ID | Event |
-| Poster images can provide visual information / context about an event |
 
 
 
