@@ -7,6 +7,7 @@
 | ---------------- | ------------- |
 | Contains user information | UserDB |
 | Attributes include device ID, name, privilege(s), optional facility, etc. | UserListDB |
+| Attributes can be updates, but all updates will have a corresponding call to the UserDB in order to keep data consistent |
 
 ## UserDB:
 | Responsibilities | Collaborators |
@@ -42,7 +43,7 @@
 | When an Event object is created, new UserListDB collections are created for all necessary User lists, and the unique ID of these lists are set as attributes of the Event object | UserListDB | QRCode |
 | Event objects also contain a reference to the unique ID of its corresponding QR code | QRCodeDB
 | Event objects also contain a reference to the unique ID of its corresponding PosterImage | PosterImage |
-| | PosterImageDB |
+| Attributes can be updated, but all updates will have a corresponding call to EventDB in order to keep data consistent| PosterImageDB |
 
 ## EventDB:
 | Responsibilities | Collaborators |
