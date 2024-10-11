@@ -5,7 +5,7 @@
 ## User:
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Contains and manages user information | UserDB |
+| Contains user information | UserDB |
 | Attributes include device ID, name, privilege(s), optional facility, etc. | UserListDB |
 
 ## UserDB:
@@ -31,13 +31,47 @@
 | Can create new lists | 
 | Can return entire lists |
 
+# **Event:**
+
+## Event:
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Contains information about an event | EventDB |
+| Attributes include id, name, organizer, facility, capacity, time, place, etc. | User |
+| Organizer attribute is the unique device ID of the User who is organizing the event| UserDB |
+| When an Event object is created, new UserListDB collections are created for all necessary User lists, and the unique ID of these lists are set as attributes of the Event object | UserListDB | QRCode |
+| Event objects also contain a reference to the unique ID of its corresponding QR code | QRCodeDB
+| Event objects also contain a reference to the unique ID of its corresponding PosterImage | PosterImage |
+| | PosterImageDB |
+
+## EventDB:
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Manages a Firebase collection of events| Event |
+| Each document is uniquely identified by Event ID, and the fields within the collection are the attributes of the Event class |
+| Can add documents |
+| Can remove documents |
+| Can edit/update the fields of a document |
+| Can return a list of all Events in the collection |
+
+
+
+
+
 # **QRCode:**
 
 ## QRCode:
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Contains a QR Code for a given Event | Event |
-| QR Code contains information about an event | User |
+| QR Code directs users to information about an event | User |
+| QR Code allows users to enter the waitlist for events |
+
+## QRCodeDB:
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Manages a Firebase collection of all QRCodes | QRCode |
+| QR codes are uniquely identified by an ID | Event |
 
 # **PosterImage:**
 
@@ -46,6 +80,13 @@
 | ---------------- | ------------- |
 | Contains a poster image for a given Event | Event |
 | Poster image provides visual information/context about an Event | User |
+
+## PosterImageDB:
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Manages a Firebase collection of all PosterImages | PosterImage |
+| PosterImages are uniquely identified by an ID | Event |
+| Poster images can provide visual information / context about an event |
 
 
 
