@@ -17,8 +17,6 @@
 | Can add documents |
 | Can remove documents |
 | Can edit the fields of a document |
-| Can return a User object |
-| Can return a list of all users in the collection |
 
 ## UserListDB:
 | Responsibilities | Collaborators |
@@ -30,7 +28,6 @@
 | Can add to a list |
 | Can remove from a list |
 | Can create new lists | 
-| Can return entire lists |
 
 # **Event:**
 
@@ -53,7 +50,6 @@
 | Can add documents |
 | Can remove documents |
 | Can edit/update the fields of a document |
-| Can return a list of all Events in the collection |
 
 
 
