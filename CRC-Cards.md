@@ -1,15 +1,13 @@
-# **CRC Cards:**
+# **User**
 
-# **User:**
-
-## User:
+## User
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Contains user information | UserDB |
 | Attributes include device ID, name, privilege(s), optional facility, etc. | UserListDB |
 | Attributes can be updated, but all updates will have a corresponding call to the UserDB in order to keep data consistent |
 
-## UserDB:
+## UserDB
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Manages a Firebase collection of users | User |
@@ -18,7 +16,7 @@
 | Can remove documents |
 | Can edit the fields of a document |
 
-## UserListDB:
+## UserListDB
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Manages a Firebase collection of lists of users | User |
@@ -29,9 +27,9 @@
 | Can remove from a list |
 | Can create new lists | 
 
-# **Event:**
+# **Event**
 
-## Event:
+## Event
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Contains information about an event | EventDB |
@@ -42,7 +40,7 @@
 | Event objects also contain a reference to the unique ID of its corresponding PosterImage | PosterImage |
 | Attributes can be updated, but all updates will have a corresponding call to EventDB in order to keep data consistent| PosterImageDB |
 
-## EventDB:
+## EventDB
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Manages a Firebase collection of events| Event |
@@ -55,30 +53,30 @@
 
 
 
-# **QRCode:**
+# **QRCode**
 
-## QRCode:
+## QRCode
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Contains a QR Code for a given Event | Event |
 | QR Code directs users to information about an event | User |
 | QR Code allows users to enter the waitlist for events |
 
-## QRCodeDB:
+## QRCodeDB
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Manages a Firebase collection of all QRCodes | QRCode |
 | QR codes are uniquely identified by an ID | Event |
 
-# **PosterImage:**
+# **PosterImage**
 
-## PosterImage:
+## PosterImage
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Contains a poster image for a given Event | Event |
 | Poster image provides visual information/context about an Event | User |
 
-## PosterImageDB:
+## PosterImageDB
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Manages a Firebase collection of all PosterImages | PosterImage |
