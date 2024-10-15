@@ -5,6 +5,7 @@
 | ---------------- | ------------- |
 | Contains user information | UserDB |
 | Attributes include device ID, name, privilege(s), optional facility, etc. | UserListDB |
+| User role(s) (entrant/organizer/admin) can be determined through the privileges attribute |
 | Attributes can be updated, but all updates will have a corresponding call to the UserDB in order to keep data consistent |
 
 ## UserDB
