@@ -5,14 +5,14 @@
 - [UI Mockups](https://github.com/CMPUT301F24butter/butter-project/wiki/UI-Mockups)
 
 ### Members
-| CCID | GitHub Username |
-| ---------------- | ------------- |
-| firoozko | arsalan-firoozkoohi |
-| bjchang | Soopyman |
-| dakay | angelcache |
-| mfarooq3 | AhmerFarooq04 |
-| npane | natepane |
-| bparkash | DbugDiver |
+| CCID | GitHub Username | Working On |
+| ---------------- | ------------- | ------------- |
+| firoozko | arsalan-firoozkoohi | UI |
+| bjchang | Soopyman | Docs/Profiles
+| dakay | angelcache | UI |
+| mfarooq3 | AhmerFarooq04 | UI |
+| npane | natepane | Database |
+| bparkash | DbugDiver | Tests |
 
 
 
