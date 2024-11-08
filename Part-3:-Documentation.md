@@ -1,1 +1,1 @@
-test
+Our documentation was created using Javadocs. We have decided to add the docs to the Repo by having it included in an "extras" folder. Here is a direct link to the Javadocs we have made for this part.
