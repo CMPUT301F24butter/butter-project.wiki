@@ -7,7 +7,7 @@
 ### Members
 | CCID | GitHub Username | Working On |
 | ---------------- | ------------- | ------------- |
-| firoozko | arsalan-firoozkoohi | UI |
+| firoozko | arsalan-firoozkoohi | UI, UML |
 | bjchang | Soopyman | Docs/Profiles
 | dakay | angelcache | UI |
 | mfarooq3 | AhmerFarooq04 | UI |
