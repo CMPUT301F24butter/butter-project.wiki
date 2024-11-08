@@ -4,11 +4,16 @@ More information about the description and parts for this project may be read [h
   
 We have decided to split our Wiki into each Part of the project that was worked on.
 ### Wiki Directory
+- [Team Meetings](https://github.com/CMPUT301F24butter/butter-project/wiki/Meetings)
 #### [Project Part 2](https://ualberta-cmput301.github.io/projects/project_part2.html)
-- [CRC Cards](https://github.com/CMPUT301F24butter/butter-project/wiki/CRC-Cards)
-- [Product Backlog](https://github.com/CMPUT301F24butter/butter-project/wiki/Product-Backlog)
+- [CRC Cards](https://github.com/CMPUT301F24butter/butter-project/wiki/Part-2:-CRC-Cards)
+- [Product Backlog](https://github.com/CMPUT301F24butter/butter-project/wiki/Part-2:-Product-Backlog)
   - [Project Board](https://github.com/orgs/CMPUT301F24butter/projects/5)
-- [UI Mockups](https://github.com/CMPUT301F24butter/butter-project/wiki/UI-Mockups)
+- [UI Mockups](https://github.com/CMPUT301F24butter/butter-project/wiki/Part-2:-UI-Mockups)
+#### [Project Part 3](https://ualberta-cmput301.github.io/projects/project_part3.html)
+- [Product Backlog](https://github.com/CMPUT301F24butter/butter-project/wiki/Part-3:-Product-Backlog)
+  - [Project Board](https://github.com/orgs/CMPUT301F24butter/projects/5)
+- [UI Mockups](https://github.com/CMPUT301F24butter/butter-project/wiki/Part-3:-UI-Mockups)
 
 ### Members
 | CCID | GitHub Username | Working On |
