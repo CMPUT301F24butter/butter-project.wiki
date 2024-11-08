@@ -1,0 +1,1 @@
+This page will contain the image to the UML Diagram for [Project Part 3](https://ualberta-cmput301.github.io/projects/project_part3.html).
