@@ -1,1 +1,2 @@
 This page will contain the image to the UML Diagram for [Project Part 3](https://ualberta-cmput301.github.io/projects/project_part3.html).
+The full diagram is in our docs folder in the repo. There is a link to the UXF file [here](link).
