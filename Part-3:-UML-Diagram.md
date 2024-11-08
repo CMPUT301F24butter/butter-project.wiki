@@ -1,5 +1,5 @@
 This page will contain the image to the UML Diagram for [Project Part 3](https://ualberta-cmput301.github.io/projects/project_part3.html).  
-The full diagram is in our docs folder in the repo. There is a link to the UXF file [here](link).
+The full diagram is in our docs folder in the repo. There is a link to the UXF file [here](https://github.com/CMPUT301F24butter/butter-project/blob/main/doc/butter_uml.uxf).
 ![image](https://github.com/user-attachments/assets/83fe89fc-55b3-4e7b-98a5-198434b6e558)
 ---
 ![image](https://github.com/user-attachments/assets/d6641976-96aa-4e67-b5b6-b7143ac6bb8a)
