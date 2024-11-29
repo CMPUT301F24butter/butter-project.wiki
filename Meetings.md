@@ -39,3 +39,18 @@ By this point, the UI is fully up and functional and now we just need to finish 
 A check in to see how everything is going, and if we will have things complete by the due date for [Project Part 3](https://ualberta-cmput301.github.io/projects/project_part3.html)
 - help Parkash with git stuff
 - Assign all to Docs and Testing for their own work.
+
+## 11/10-11/17 - Reading Week Break
+
+## 11/21 - Meeting 7
+A check in to see how everything is going, and begin to ensure that we have everything planned out for turning this in.
+- Events basically complete
+- Need to finish Maps, Notifications, Home Page, and other small changes
+
+## 11/28 - Meeting 8
+Follow up with work assigned in the previous meeting.
+- Sort out Map stuff
+- Change way we plan to implement notifications
+- Double check we are close to finishing:
+  - Events, Profiles, Home, etc is finished.
+
