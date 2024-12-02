@@ -53,4 +53,5 @@ Follow up with work assigned in the previous meeting.
 - Change way we plan to implement notifications
 - Double check we are close to finishing:
   - Events, Profiles, Home, etc is finished.
+- Plan our final sprint
 
