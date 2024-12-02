@@ -1,4 +1,4 @@
-This page will contain the image to the UML Diagram for [Project Part 4](https://ualberta-cmput301.github.io/projects/project_part4.html).  
+This page contains the image to the UML Diagram for [Project Part 4](https://ualberta-cmput301.github.io/projects/project_part4.html).  
 The full diagram is in our docs folder in the repo. There is a link to the raw UXF file [here](https://github.com/CMPUT301F24butter/butter-project/blob/main/doc/butter_uml.uxf).
 ---
 ### Note: The screenshots cause the UML to be very defragmented, so refer to the XML above to view the UML Diagram in full.
